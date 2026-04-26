@@ -2,13 +2,13 @@ pipeline{
     agent any
 
     environment {
-        IMAGE = "rakesh/demo-app:latest"
+        IMAGE = "coolrakesh147/demo-app:latest"
     }
 
     stages{
         stage('Clone'){
             steps{
-                git 'https://github.com/gitrak/demo-app.git'
+                git branch: 'main', url: 'https://github.com/gitrak/demo-app.git'
             }
         }
 
